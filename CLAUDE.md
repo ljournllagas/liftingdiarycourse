@@ -2,6 +2,12 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## IMPORTANT: Docs-First Rule
+
+**Before generating any code, Claude Code MUST first check the `/docs` directory for relevant documentation.** If a docs file exists that covers the feature, library, or pattern being implemented, it must be read and followed. The docs files are the source of truth for how things should be built in this project.
+
+- /docs/ui.md
+
 ## Project Overview
 
 Lifting Diary — a Next.js 16 application using the App Router, React 19, TypeScript, and Tailwind CSS v4. Currently a fresh scaffold from `create-next-app`.
